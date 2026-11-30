@@ -15,8 +15,12 @@ class TagDetector:
         dictionaries = {"25h9": cv2.aruco.DICT_APRILTAG_25h9,
                         "36h11": cv2.aruco.DICT_APRILTAG_36h11}
         dictionary = cv2.aruco.getPredefinedDictionary(dictionaries[cfg.get("tag_family", "36h11")])
-        params = (cv2.aruco.DetectorParameters() if hasattr(cv2.aruco, "DetectorParameters")
-                  else cv2.aruco.DetectorParameters_create())
+        # Older bindings expose DetectorParameters but require the factory to
+        # initialize its native object. Direct construction can segfault when
+        # assigning cornerRefinementMethod (observed with Ubuntu OpenCV 4.6).
+        params = (cv2.aruco.DetectorParameters_create()
+                  if hasattr(cv2.aruco, "DetectorParameters_create")
+                  else cv2.aruco.DetectorParameters())
         params.cornerRefinementMethod = cv2.aruco.CORNER_REFINE_SUBPIX
         self.detector = (cv2.aruco.ArucoDetector(dictionary, params)
                          if hasattr(cv2.aruco, "ArucoDetector") else None)

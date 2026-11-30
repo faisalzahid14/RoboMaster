@@ -1,13 +1,26 @@
 {
+  "n": 7,
+  "odom": {
+    "mean_error_cm": 3.4072510750366782,
+    "rmse_cm": 3.643454859389157,
+    "max_cm": 6.270309143613235,
+    "bias_x_cm": 0.6000818407387991,
+    "bias_y_cm": -2.810777231573645
+  },
+  "ekf": {
+    "mean_error_cm": 2.376236327466823,
+    "rmse_cm": 2.514840907735529,
+    "max_cm": 3.063092707756981,
+    "bias_x_cm": 2.2752128346563576,
+    "bias_y_cm": -0.4344892594054382
+  },
+  "ekf_closer": 4,
+  "one_sigma_x": 7,
+  "sigma_x_mean_cm": 5.768821463826853,
+  "one_sigma_y": 7,
+  "sigma_y_mean_cm": 1.9562797814441548,
+  "mean_error_reduction_pct": 30.25942981201515,
   "n_tape": 10,
-  "mean_gap_cm": 18.5,
-  "sd_gap_cm": 1.2909944487358056,
-  "median_gap_cm": 18.75,
-  "gap_range_cm": [
-    15.5,
-    20
-  ],
-  "mean_center_x_m": 1.325,
   "n_paired": 7,
   "paired_runs": [
     "run02",
@@ -19,26 +32,46 @@
     "run10"
   ],
   "n_abort_with_tape": 2,
-  "odom": {
-    "mean_error_cm": 3.4072510750366782,
-    "rmse_cm": 3.6434548593891565,
-    "max_cm": 6.270309143613235,
-    "bias_x_cm": 0.6000818407387991,
-    "bias_y_cm": -2.810777231573645
+  "all_measured_endpoints": {
+    "n": 9,
+    "odom": {
+      "mean_error_cm": 3.660238301723531,
+      "rmse_cm": 3.9419825619368956,
+      "max_cm": 6.270309143613235,
+      "bias_x_cm": 0.04520635163421814,
+      "bias_y_cm": -3.1035817401135444
+    },
+    "ekf": {
+      "mean_error_cm": 2.0403366253512636,
+      "rmse_cm": 2.256924986444186,
+      "max_cm": 3.063092707756981,
+      "bias_x_cm": 1.9148638138086094,
+      "bias_y_cm": -0.46053380312552405
+    },
+    "ekf_closer": 6,
+    "one_sigma_x": 9,
+    "sigma_x_mean_cm": 5.767073932852524,
+    "one_sigma_y": 9,
+    "sigma_y_mean_cm": 2.1761467402320753,
+    "mean_error_reduction_pct": 44.25672709914787
   },
-  "ekf": {
-    "mean_error_cm": 2.3762363274668226,
-    "rmse_cm": 2.514840907735529,
-    "max_cm": 3.063092707756981,
-    "bias_x_cm": 2.2752128346563576,
-    "bias_y_cm": -0.4344892594054382
-  },
-  "ekf_closer": 4,
-  "one_sigma_x": 7,
-  "one_sigma_y": 7,
-  "sigma_x_mean_cm": 5.768821463826853,
-  "sigma_y_mean_cm": 1.9562797814441546,
+  "mean_gap_cm": 18.5,
+  "sd_gap_cm": 1.2909944487358056,
+  "median_gap_cm": 18.75,
+  "gap_range_cm": [
+    15.5,
+    20.0
+  ],
+  "mean_center_x_m": 1.325,
   "duration_mean_s": 29.155553957142338,
   "updates_mean": 123.14285714285714,
-  "mean_error_reduction_pct": 30.25942981201516
+  "attempt_status_counts": {
+    "GOAL_REACHED": 11,
+    "ABORT_START_TIMEOUT": 1,
+    "ABORT_ODOMETRY": 2,
+    "ABORT_TAG_LOST": 4
+  },
+  "replayed_attempts": 17,
+  "replay_max_difference": 0.0,
+  "scope": "Completed-only statistics retained; all nine measured endpoints also reported, including two aborts."
 }

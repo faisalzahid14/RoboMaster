@@ -326,8 +326,35 @@ in stationary checks and an uncounted pilot before the repeated experiment.
 
 ## Physical experiment report (November 2026)
 
-The [physical run report](report/RoboMaster_Phase4_Physical_Report.pdf) includes the tape measurements, seven paired GOAL_REACHED logs, EKF and odometry endpoint errors, and all eight graphs. The editable report is [DOCX](report/RoboMaster_Phase4_Physical_Report.docx). Data and summary are in [`results/`](results/); individual graphs with equations on each figure are in [`figures/`](figures/).
+The six-page [physical run report](report/RoboMaster_Phase4_Physical_Report.pdf) and editable [DOCX](report/RoboMaster_Phase4_Physical_Report.docx) contain the method, setup, Q/R selection rationale, endpoint estimates and errors, per-trial sigma x/y, and discussion. The report contains only the explicitly required trajectory plots, combined in one figure with odometry and EKF panels. Coordinate errors and one-sigma uncertainties are tabulated and discussed. Other diagnostic figures in `figures/` are supplementary and are not included in the report.
 
-Ten front-gap measurements average 18.5 cm against a 15 cm target. Seven paired endpoint comparisons give mean odometry error 3.41 cm and bearing-EKF error 2.38 cm. Run03 and run09 have tape measurements after tag-loss aborts; run11 has no supplied log. These three runs are excluded from paired endpoint statistics.
+Ten front-gap measurements average 18.5 cm against a 15 cm target. Nine have matching logs: seven GOAL_REACHED trials and two ABORT_TAG_LOST trials (run03 and run09). All nine endpoint comparisons are now tabulated with terminal status. Their mean errors are 3.66 cm for odometry and 2.04 cm for EKF. The separately retained seven-completion subset has means 3.41 cm and 2.38 cm. Run11 has no matching log and contributes no estimator accuracy or uncertainty result. Nine measured endpoints do not mean nine successful goal completions; if eight completed paired trials are required, another measured completion is needed.
+
+The assignment's straight-path setup was varied to the curved path, confirmed as accepted by the experimenter for this submission. No straight-line trial results are claimed.
 
 The raw logs supplied for this analysis, including attempts excluded from paired statistics, are in [`results/physical_runs/`](results/physical_runs/).
+
+### Rebuild the physical submission
+
+Use a separate analysis environment so report dependencies do not alter the ROS installation:
+
+```bash
+python3 -m venv --system-site-packages /tmp/robomaster-report-env
+/tmp/robomaster-report-env/bin/python -m pip install -r requirements-report.txt
+/tmp/robomaster-report-env/bin/python physical_report.py
+```
+
+The PDF renderer uses DejaVu Sans from `/usr/share/fonts/truetype/dejavu/`, normally supplied by Ubuntu's `fonts-dejavu-core` package. `--output-dir /tmp/phase4-report-preview` builds a separate preview without replacing the submission artifacts.
+
+The script reads [`endpoint_measurements.csv`](results/endpoint_measurements.csv) and the original trace/metadata archive, verifies all nonempty EKF event logs, and rebuilds:
+
+- The PDF/DOCX report and `figures/required_01_trajectories.png`.
+- `results/physical_run_metrics.csv` and `results/summary.json`, with separate completed-only and all-measured cohorts.
+- The nine-entry `results/physical_runs/ground_truth.csv`, preserving the aborted-trial status in each note. The general `plot_results.py` pipeline still selects GOAL_REACHED trials only.
+- `results/recorded_config.json`, extracted from the identical physical metadata snapshots. This is the configuration used for analysis; `config.json` is a setup template, not a verified live configuration.
+
+Endpoint input values were transcribed from the existing physical report and results, not newly measured. Heading and measurement resolution remain unknown. The optional comparison omitting covariance propagation was not undertaken.
+
+### Demonstration video
+
+**Upload pending:** the experimenter confirmed that a demonstration video exists and will upload it to GitHub. Upload it as `media/experimental_setup_and_motion.mp4`, or attach a larger video to a GitHub Release and add its URL here. The video should show the setup, known tag placement, marked starting pose, and robot motion. The video submission is not complete until the upload/link is available.

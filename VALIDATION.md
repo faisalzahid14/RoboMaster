@@ -1,8 +1,8 @@
 # Validation
 
-Validated 30 November 2026 without a physical robot or running ROS 2 driver.
+Software revalidated 30 November 2026 without a connected physical robot or running ROS 2 driver. Archived physical logs were audited separately.
 
-- 29 tests passed with NumPy and OpenCV contrib headless 4.10.0.84.
+- All 32 tests passed with Python 3.12, NumPy, Matplotlib and Ubuntu OpenCV 4.6.0. Legacy OpenCV detector parameters use the factory constructor; test markers support both old and new APIs.
 - Finite-difference motion/bearing Jacobians, covariance symmetry/positive
   definiteness, outlier rejection, command bounds, and event replay were checked.
 - Actual synthetic AprilTag 25h9 ID 1 images were detected. Bearing can be
@@ -16,9 +16,9 @@ Validated 30 November 2026 without a physical robot or running ROS 2 driver.
 - Setup record signatures reject changed geometry.
 - Three seeded synthetic trials and the plotting/report pipeline are included
   as illustrative examples, clearly labelled simulation.
+- Three physical-report tests protect completed/aborted cohort separation, the original run02 measurement mapping, historical mean errors, and the unlogged run11 exclusion.
+- All 17 nonempty archived event sequences replayed exactly in this environment. All 18 attempts have identical recorded configurations.
+- Recomputed historical endpoint estimates, errors and uncertainties matched the previous metrics to numerical precision. There are nine matched measured endpoints, including two tag-loss aborts, and seven completed paired trials. The completed-only analysis pipeline independently reproduced the seven-run means.
+- Rebuilt and inspected the six-page physical PDF. The editable DOCX contains one figure (the required odometry/EKF trajectory panels) and six tables. The report omits supplementary diagnostic graphs.
 
-The real driver launch, ROS transport, measurement GUI, camera mounting,
-range-sensor placement, command signs, stopping distance, and robot behaviour
-have not been verified on your hardware. Run the stationary checks and an
-uncounted pilot before counted trials. The simulator does not predict actual
-RoboMaster performance.
+Physical motion and outcomes are documented by the archived trial logs and reported tape measurements. This audit does not independently verify driver launch, ROS transport, camera mounting, range-sensor placement, command signs, or stopping distance on live hardware. The curved-path variation was confirmed as accepted by the experimenter. A demonstration video exists according to the experimenter; its GitHub upload/link remains pending. The simulator does not predict actual RoboMaster performance.

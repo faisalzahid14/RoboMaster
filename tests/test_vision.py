@@ -15,6 +15,13 @@ except ImportError:
 from core import load_config
 
 
+def synthetic_marker(dictionary, tag_id):
+    # OpenCV renamed this generator when introducing the ArucoDetector API.
+    generate = (cv2.aruco.generateImageMarker if hasattr(cv2.aruco, "generateImageMarker")
+                else cv2.aruco.drawMarker)
+    return generate(dictionary, tag_id, 160)
+
+
 @unittest.skipIf(cv2 is None, "OpenCV unavailable in this analysis environment")
 class VisionTests(unittest.TestCase):
     def test_padded_rgb_and_mono_image(self):
@@ -45,7 +52,7 @@ class VisionTests(unittest.TestCase):
         cfg = load_config(Path(__file__).resolve().parents[1]/"config.json")
         detector = TagDetector(cfg)
         dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_APRILTAG_25h9)
-        marker = cv2.aruco.generateImageMarker(dictionary, cfg["tag_id"], 160)
+        marker = synthetic_marker(dictionary, cfg["tag_id"])
         image = np.full((720, 1280), 255, np.uint8)
         image[280:440, 760:920] = marker
         K = np.array([[900, 0, 640], [0, 900, 360], [0, 0, 1.]], float)
@@ -58,7 +65,7 @@ class VisionTests(unittest.TestCase):
         cfg["tag_edge_m"] = None
         detector = TagDetector(cfg)
         dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_APRILTAG_25h9)
-        marker = cv2.aruco.generateImageMarker(dictionary, cfg["tag_id"], 160)
+        marker = synthetic_marker(dictionary, cfg["tag_id"])
         image = np.full((720, 1280), 255, np.uint8)
         image[280:440, 760:920] = marker
         K = np.array([[900, 0, 640], [0, 900, 360], [0, 0, 1.]], float)
