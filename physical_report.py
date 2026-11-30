@@ -10,6 +10,7 @@ import csv
 import json
 import math
 import os
+import re
 from collections import Counter
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -26,6 +27,7 @@ from replay import verify
 
 ROOT = Path(__file__).resolve().parent
 REPO_URL = "https://github.com/faisalzahid14/RoboMaster_Phase4"
+VIDEO_URL = REPO_URL + "/blob/main/media/experimental_setup_and_motion.mp4"
 
 
 def read_csv(path):
@@ -256,7 +258,7 @@ def report_blocks(cfg, metrics, paired, completed, summary):
         ["Required trajectory plots", "Odometry and EKF panels included; uncertainties tabulated"],
         ["GitHub code and reproducible analysis", REPO_URL],
         ["Curved-path variation", "Accepted variation confirmed by experimenter"],
-        ["Demonstration video", "Experimenter has video and will upload it to GitHub; upload/link pending"],
+        ["Demonstration video", "Updated video supplied at 16.31.37, included unchanged: " + VIDEO_URL],
         ["Optional omitted-propagation comparison", "Not undertaken; optional"],
     ])
     text("References: Advanced Robotics SCE 672, Project Phase 4 assignment (supplied PDF); supplied Waleed Afzaal Phase 4 source/example, adapted with attribution; this repository's configuration, physical event logs and tape endpoint records. No other student's endpoint results or simulated trajectories are used as physical evidence.")
@@ -265,6 +267,9 @@ def report_blocks(cfg, metrics, paired, completed, summary):
 
 def render(output, blocks):
     from docx import Document
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.opc.constants import RELATIONSHIP_TYPE as RT
     from docx.shared import Inches, Pt
     from reportlab.lib import colors
     from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
@@ -296,6 +301,27 @@ def render(output, blocks):
     section.footer.paragraphs[0].text = "Faisal Zahid | SCE 672 | RoboMaster Phase 4"
     story = []
     width = A4[0] - 2 * 46.8
+    def pdf_text(content):
+        return re.sub(r"https://[^\s<>]+", lambda m: '<link href="' + m[0] + '" color="#173f5f">' + m[0] + '</link>', escape(str(content)))
+
+    def word_text(paragraph, content):
+        for token in re.split(r"(https://\S+)", str(content)):
+            if not token.startswith("https://"):
+                paragraph.add_run(token)
+                continue
+            link = OxmlElement("w:hyperlink")
+            link.set(qn("r:id"), paragraph.part.relate_to(token, RT.HYPERLINK, is_external=True))
+            run = OxmlElement("w:r")
+            props = OxmlElement("w:rPr")
+            style = OxmlElement("w:rStyle")
+            style.set(qn("w:val"), "Hyperlink")
+            props.append(style)
+            run.append(props)
+            value = OxmlElement("w:t")
+            value.text = token
+            run.append(value)
+            link.append(run)
+            paragraph._p.append(link)
     for kind, content in blocks:
         if kind == "page":
             story.append(PageBreak()); doc.add_page_break()
@@ -307,7 +333,7 @@ def render(output, blocks):
             story.append(Image(str(path), width=width, height=height))
             doc.add_picture(str(path), width=Inches(6.95))
         elif kind == "table":
-            rendered = [[Paragraph(escape(str(cell)), styles["CellReport"]) for cell in row] for row in content]
+            rendered = [[Paragraph(pdf_text(cell), styles["CellReport"]) for cell in row] for row in content]
             cols = len(content[0])
             widths = [width / cols] * cols
             if cols == 2: widths = [width * .35, width * .65]
@@ -326,16 +352,16 @@ def render(output, blocks):
             for row in content:
                 cells = word_table.add_row().cells
                 for cell, value in zip(cells, row):
-                    cell.text = str(value)
+                    word_text(cell.paragraphs[0], value)
                     for p in cell.paragraphs:
                         for run in p.runs: run.font.size = Pt(8)
             doc.add_paragraph()
         else:
             style = {"title": "TitleReport", "heading": "HeadingReport", "text": "BodyReport"}[kind]
-            story.append(Paragraph(escape(content), styles[style]))
+            story.append(Paragraph(pdf_text(content), styles[style]))
             if kind == "title": doc.add_heading(content, 0)
             elif kind == "heading": doc.add_heading(content, 1)
-            else: doc.add_paragraph(content)
+            else: word_text(doc.add_paragraph(), content)
     def footer(canvas, document):
         canvas.saveState()
         canvas.setFont("Report", 8)

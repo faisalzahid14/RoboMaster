@@ -357,4 +357,6 @@ Endpoint input values were transcribed from the existing physical report and res
 
 ### Demonstration video
 
-**Upload pending:** the experimenter confirmed that a demonstration video exists and will upload it to GitHub. Upload it as `media/experimental_setup_and_motion.mp4`, or attach a larger video to a GitHub Release and add its URL here. The video should show the setup, known tag placement, marked starting pose, and robot motion. The video submission is not complete until the upload/link is available.
+[Watch or download the experimental video](media/experimental_setup_and_motion.mp4).
+
+The updated `WhatsApp Video 2026-11-30 at 16.31.37.mp4` is included unchanged as `media/experimental_setup_and_motion.mp4`. The physical report links to this video in its submission table.
