@@ -1,0 +1,44 @@
+{
+  "n_tape": 10,
+  "mean_gap_cm": 18.5,
+  "sd_gap_cm": 1.2909944487358056,
+  "median_gap_cm": 18.75,
+  "gap_range_cm": [
+    15.5,
+    20
+  ],
+  "mean_center_x_m": 1.325,
+  "n_paired": 7,
+  "paired_runs": [
+    "run02",
+    "run04",
+    "run05",
+    "run06",
+    "run07",
+    "run08",
+    "run10"
+  ],
+  "n_abort_with_tape": 2,
+  "odom": {
+    "mean_error_cm": 3.4072510750366782,
+    "rmse_cm": 3.6434548593891565,
+    "max_cm": 6.270309143613235,
+    "bias_x_cm": 0.6000818407387991,
+    "bias_y_cm": -2.810777231573645
+  },
+  "ekf": {
+    "mean_error_cm": 2.3762363274668226,
+    "rmse_cm": 2.514840907735529,
+    "max_cm": 3.063092707756981,
+    "bias_x_cm": 2.2752128346563576,
+    "bias_y_cm": -0.4344892594054382
+  },
+  "ekf_closer": 4,
+  "one_sigma_x": 7,
+  "one_sigma_y": 7,
+  "sigma_x_mean_cm": 5.768821463826853,
+  "sigma_y_mean_cm": 1.9562797814441546,
+  "duration_mean_s": 29.155553957142338,
+  "updates_mean": 123.14285714285714,
+  "mean_error_reduction_pct": 30.25942981201516
+}

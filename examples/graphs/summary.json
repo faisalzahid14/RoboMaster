@@ -1,0 +1,23 @@
+{
+  "mode": "simulation",
+  "successful_runs": 3,
+  "endpoint_measured_runs": 3,
+  "excluded": [],
+  "note": "Synthetic data",
+  "uncertainty_note": "Coordinate-wise coverage is approximate; small sample and measurement uncertainty do not establish calibration",
+  "odom": {
+    "mean_endpoint_error_cm": 7.064979116255499,
+    "endpoint_rmse_cm": 7.478704097859114,
+    "max_endpoint_error_cm": 9.838272428579268
+  },
+  "ekf": {
+    "mean_endpoint_error_cm": 4.932131238691417,
+    "endpoint_rmse_cm": 5.387688183923936,
+    "max_endpoint_error_cm": 6.85553249538563
+  },
+  "ekf_closer_count": 3,
+  "coordinate_1sigma_counts": {
+    "x": 1,
+    "y": 0
+  }
+}
