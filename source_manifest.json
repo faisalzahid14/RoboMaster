@@ -1,0 +1,417 @@
+[
+  {
+    "path": "source/calibration/bearing_halfway.csv",
+    "bytes": 28791,
+    "sha256": "248c38d30cb8998fe2157b310d7bdb505a27ff779583765b8044c2d60dff3d5b"
+  },
+  {
+    "path": "source/calibration/range_second.csv",
+    "bytes": 1956,
+    "sha256": "14ab0185edc619fb3878d4d302bb31b97993bad111c0401d22c130dcd2309b7f"
+  },
+  {
+    "path": "source/calibration/range_start.csv",
+    "bytes": 1957,
+    "sha256": "5378aa753017606ca4b15f1d69384309da5b097a3a060f74f3fcb18a253a3788"
+  },
+  {
+    "path": "source/calibration/range_third.csv",
+    "bytes": 1959,
+    "sha256": "3880d8c7f73108514fd1031df1ed635571746a4964c43a38344b262318b951e5"
+  },
+  {
+    "path": "source/calibration/travel_run1.csv",
+    "bytes": 49447,
+    "sha256": "04649ca722924b8551d928115ca630445f669aac9c01d4dcfa0288dc93589293"
+  },
+  {
+    "path": "source/calibration/travel_run2.csv",
+    "bytes": 55527,
+    "sha256": "ed8e81f9b7bc860de675030c98e83cdd020a5953a3ebf27148687778d10c6649"
+  },
+  {
+    "path": "source/calibration/travel_run3.csv",
+    "bytes": 45210,
+    "sha256": "fa07823a1f5c2cfea0a28ac69a71cc074442b7f1b333c98c25eefb598ed8cdf2"
+  },
+  {
+    "path": "source/code/calibrate_bearing.py",
+    "bytes": 3319,
+    "sha256": "6c70a3bae87c2e5f11f69c067db573cc60b39dba763fa4d3abf77be1982579e1"
+  },
+  {
+    "path": "source/code/calibrate_travel.py",
+    "bytes": 3646,
+    "sha256": "4fd4b10e0dddc0ff0a2cc81c841919ff02930ade8f5fe6e18b7eab271af49015"
+  },
+  {
+    "path": "source/code/phase5_analyze_trial.py",
+    "bytes": 6473,
+    "sha256": "5e0da81c7060098bc12527e0eeec42fe073cb0ab58d0ea5cfbdff8f82a7e6d29"
+  },
+  {
+    "path": "source/code/phase5_estimator.py",
+    "bytes": 4559,
+    "sha256": "07286a2fdecdcea7606384b1877002b9798c6c45ce436e42bec2b487b695ef89"
+  },
+  {
+    "path": "source/code/phase5_halfway_capture.py",
+    "bytes": 4166,
+    "sha256": "65fd09cac62a6a49cda86a15c350842c3cc55ef4ad381b2f0006070a16335fb8"
+  },
+  {
+    "path": "source/code/phase5_halfway_capture_trial02.py",
+    "bytes": 4166,
+    "sha256": "a9f1f75d8bb6dbfa6d3f395a63e546322dbf134a51f251a769de881f23fbff9c"
+  },
+  {
+    "path": "source/code/phase5_halfway_capture_trial03.py",
+    "bytes": 4166,
+    "sha256": "23339ecd50a9411818a2dd665d466bc4159daffc5dbc9346b9a8b6f8bbe4af5b"
+  },
+  {
+    "path": "source/code/phase5_halfway_capture_trial04.py",
+    "bytes": 4166,
+    "sha256": "64f04ee981a0f3d35d1c528e206d6618a89775d09a6418237c034d846feaa0ae"
+  },
+  {
+    "path": "source/code/phase5_halfway_capture_trial05.py",
+    "bytes": 4166,
+    "sha256": "6b032e9c7058316bd238d1a8bd5ea0c4191fe93b6419814864b3f974554b162c"
+  },
+  {
+    "path": "source/code/phase5_halfway_drive.py",
+    "bytes": 4994,
+    "sha256": "ece578b4b12844eac1fe31a87155800c6b84884419db159c99a4cb0ab4ef79d9"
+  },
+  {
+    "path": "source/code/phase5_halfway_drive_trial02.py",
+    "bytes": 4994,
+    "sha256": "d2395dab6a88456a6054befcb87e2d82782379a899152f6c99b68326a218d890"
+  },
+  {
+    "path": "source/code/phase5_halfway_drive_trial03.py",
+    "bytes": 4994,
+    "sha256": "41680671817339739da99453d15b7f334aa73d25a03b72918b8ce87583b54fc3"
+  },
+  {
+    "path": "source/code/phase5_halfway_drive_trial04.py",
+    "bytes": 4994,
+    "sha256": "73b5d3f867bd52b6c44a85f3e217927e42cac4d4937e352ed1db0f221771ae8b"
+  },
+  {
+    "path": "source/code/phase5_halfway_drive_trial05.py",
+    "bytes": 4994,
+    "sha256": "1fa1a1081a9fae11920d6d3f7e7df01bb4c008cf4cd381229b1310ce9c4dc251"
+  },
+  {
+    "path": "source/code/phase5_start_capture.py",
+    "bytes": 5400,
+    "sha256": "182f22accb692f3fda0289651fd4c3c8f6de791ccf60e9ab500b1c6db47c70b7"
+  },
+  {
+    "path": "source/code/phase5_start_capture_trial02.py",
+    "bytes": 5400,
+    "sha256": "b31f612dd244d7101b85be0d0987e73320b928b2da859069293a2decd26ef42c"
+  },
+  {
+    "path": "source/code/phase5_start_capture_trial03.py",
+    "bytes": 5400,
+    "sha256": "d638d80bbccc8ad24ea396f3232f3a44dc780a0de3e79b7973e60a4d362964bc"
+  },
+  {
+    "path": "source/code/phase5_start_capture_trial04.py",
+    "bytes": 5400,
+    "sha256": "b0791dbf1632f227b0f69ad5585cb153b9f095ab65ffc4891cb5e400cdc1f5e4"
+  },
+  {
+    "path": "source/code/phase5_start_capture_trial05.py",
+    "bytes": 5400,
+    "sha256": "eea532af369086ed4104f54bf8b9e7744f65c93abb86741924c741f76c295d21"
+  },
+  {
+    "path": "source/data/trial01/halfway.json",
+    "bytes": 208,
+    "sha256": "40c51eb71c795b461111540cabf88068dd84f769ec40a74597b9384e4073be19"
+  },
+  {
+    "path": "source/data/trial01/halfway_bearings.csv",
+    "bytes": 8784,
+    "sha256": "647deff1b57f4b59fb845c6d1e6a31e8c6800675cf3e95a27b516282dc0e9801"
+  },
+  {
+    "path": "source/data/trial01/halfway_range.csv",
+    "bytes": 1185,
+    "sha256": "60820d0d9691b83ea9707d277070eae006559bbddef37c6e257e475f1a7d6dad"
+  },
+  {
+    "path": "source/data/trial01/motion.csv",
+    "bytes": 55669,
+    "sha256": "83ac96731cd5817189b5daa801e7d98dde6caad0a836d97b25ca2198b704d9e2"
+  },
+  {
+    "path": "source/data/trial01/motion.json",
+    "bytes": 321,
+    "sha256": "fdf01d6851df54ced20f966f9e7c9ccfd31f603e3304cdd5f2e0c18e24d4f7c3"
+  },
+  {
+    "path": "source/data/trial01/results/estimate.json",
+    "bytes": 1857,
+    "sha256": "9b1f69d2f97ba6279f325912f925e7de35836c968b2c5088e93c9dfb8b4f8310"
+  },
+  {
+    "path": "source/data/trial01/results/tag_map.png",
+    "bytes": 87118,
+    "sha256": "d52588956362ef519e89273d932c1224fa0ba5b3c2c9d6715772d18c9f56e3b5"
+  },
+  {
+    "path": "source/data/trial01/results/updates.csv",
+    "bytes": 46627,
+    "sha256": "d6b37cc45f562cc692502a6527870d98843a86d6208ca10bf4a099f88214576a"
+  },
+  {
+    "path": "source/data/trial01/start.json",
+    "bytes": 582,
+    "sha256": "3f95590a9c0802fd60d26b6aeacf3793bb0acde1263295ab9315c57415525469"
+  },
+  {
+    "path": "source/data/trial01/start_bearings.csv",
+    "bytes": 8799,
+    "sha256": "a4671e518ed302659fb922789e19c31e675f44c79cc700ff12e1385ddfe7068c"
+  },
+  {
+    "path": "source/data/trial01/start_range.csv",
+    "bytes": 1963,
+    "sha256": "ce106c08586d3e47306d1f692da238db237b22bbf58c986fe114aed3c21238aa"
+  },
+  {
+    "path": "source/data/trial02/halfway.json",
+    "bytes": 212,
+    "sha256": "83081d2080220a9aa7271c934711eba206d555c07dcac2dcdcc6cb44445b962e"
+  },
+  {
+    "path": "source/data/trial02/halfway_bearings.csv",
+    "bytes": 8727,
+    "sha256": "5f9f3ba39ba5a54f2198cfabf5920403faa846b9986471ae492afc145faffdf9"
+  },
+  {
+    "path": "source/data/trial02/halfway_range.csv",
+    "bytes": 1166,
+    "sha256": "659b9854972b06ac1933696cfca98a166142c761947bc10b407d7a9b91a57eba"
+  },
+  {
+    "path": "source/data/trial02/motion.csv",
+    "bytes": 56957,
+    "sha256": "0de97457b58a65fc31aceacc2bccf654dc127f2ab7e2219aa3f12bdd7a753772"
+  },
+  {
+    "path": "source/data/trial02/motion.json",
+    "bytes": 326,
+    "sha256": "ffa42e534927b287fa46dbf82a8008f08415facec5cb1a1a1f483f57260c1597"
+  },
+  {
+    "path": "source/data/trial02/results/estimate.json",
+    "bytes": 1858,
+    "sha256": "bc9c55d14907992135769353547618e1c5ba5c2c3a162035a13802c5042d55d8"
+  },
+  {
+    "path": "source/data/trial02/results/tag_map.png",
+    "bytes": 88252,
+    "sha256": "db71522118e50bb5178623ec63246c68945de78eeec64f3ccfac29351cb0d76c"
+  },
+  {
+    "path": "source/data/trial02/results/updates.csv",
+    "bytes": 46738,
+    "sha256": "74b110ae50a25b04d514546c82db70a431bce0c09a27187d34977e07468c0694"
+  },
+  {
+    "path": "source/data/trial02/start.json",
+    "bytes": 582,
+    "sha256": "6c9812cb79242850471d290c835d27cf435eb8d08d12a4d047fc5c598e7d4f7c"
+  },
+  {
+    "path": "source/data/trial02/start_bearings.csv",
+    "bytes": 8794,
+    "sha256": "0e842e706e5d8394a955f68b65711081d55b6f3f2bea03410dc93879da61f1ba"
+  },
+  {
+    "path": "source/data/trial02/start_range.csv",
+    "bytes": 1960,
+    "sha256": "76fb122cfefb3d13634a28f22e63eed1495fda07126f340b7282b365d2cfc4ea"
+  },
+  {
+    "path": "source/data/trial03/halfway.json",
+    "bytes": 210,
+    "sha256": "e4af5f7bd6017a7b4167651f30decdf7ed21517d5c89ace862b6d50653f17784"
+  },
+  {
+    "path": "source/data/trial03/halfway_bearings.csv",
+    "bytes": 8784,
+    "sha256": "064c8c3be79872b015cbdd7905c39f453e624c2c26a61f10fbd6c68e3b6129c4"
+  },
+  {
+    "path": "source/data/trial03/halfway_range.csv",
+    "bytes": 1182,
+    "sha256": "b1c4d1c7155a2dc03b9f78268db20e08526eb44fc130d9f036235970cbc414f3"
+  },
+  {
+    "path": "source/data/trial03/motion.csv",
+    "bytes": 58092,
+    "sha256": "39f0414ba90dc74b35e838be9310504fa3abf6732133e343e73bb15c82542436"
+  },
+  {
+    "path": "source/data/trial03/motion.json",
+    "bytes": 324,
+    "sha256": "cb3599926ccbb97a61cb9478d0f00b18f2641a1c5dbc706f5c2fd5fba80be617"
+  },
+  {
+    "path": "source/data/trial03/results/estimate.json",
+    "bytes": 1858,
+    "sha256": "3348c6db86f851d40a6e3eae45d98e0e44231c27921924606731388cebca257c"
+  },
+  {
+    "path": "source/data/trial03/results/tag_map.png",
+    "bytes": 88778,
+    "sha256": "566b5d4464313df69a5280df463420fb862c9a99c73d6dded204214c7ece07ff"
+  },
+  {
+    "path": "source/data/trial03/results/updates.csv",
+    "bytes": 47083,
+    "sha256": "1cf23593fa9e31999dc63c4013fb2799a646ca6df3491c2d225b62fedf4d9d8c"
+  },
+  {
+    "path": "source/data/trial03/start.json",
+    "bytes": 581,
+    "sha256": "01f54d3e2e9818a20152cda41c5c896836827b080d6687aa9ef23803d3582b41"
+  },
+  {
+    "path": "source/data/trial03/start_bearings.csv",
+    "bytes": 8736,
+    "sha256": "ad32068352b153b97e4a709a68e8b8fce72b32ef6cf1523e5c48572ff8d82848"
+  },
+  {
+    "path": "source/data/trial03/start_range.csv",
+    "bytes": 1952,
+    "sha256": "78ac18c8c2c7f1f8a987d71a702f8ef96733a3014c157c62a131fd5cd93d02ee"
+  },
+  {
+    "path": "source/data/trial04/halfway.json",
+    "bytes": 211,
+    "sha256": "5f38352663244343199d31fc8b1acc00501e84e512171d81bce0f8f195648551"
+  },
+  {
+    "path": "source/data/trial04/halfway_bearings.csv",
+    "bytes": 8844,
+    "sha256": "6419eaf1c9e20bcd57913af054fb5ce160939cfc4d2e0cbb2794981f0b58b156"
+  },
+  {
+    "path": "source/data/trial04/halfway_range.csv",
+    "bytes": 1187,
+    "sha256": "a196a599a76fbeacaf15ba4c1ec9cea3a44a23f505f33672bd41075d2f9aa192"
+  },
+  {
+    "path": "source/data/trial04/motion.csv",
+    "bytes": 58035,
+    "sha256": "dfb28ad5734454fd86a45aa612498c7b76bb2c53e00910a79539e9ab043a0866"
+  },
+  {
+    "path": "source/data/trial04/motion.json",
+    "bytes": 324,
+    "sha256": "149ec201e1aefc4e915e08b43663f67d3217a22db7917a7217a7dd43a03ff99d"
+  },
+  {
+    "path": "source/data/trial04/results/estimate.json",
+    "bytes": 1856,
+    "sha256": "4c196300a751c9d6930ca29c0cc203d338e7db8bb9231e87aeda5a9cab7ec932"
+  },
+  {
+    "path": "source/data/trial04/results/tag_map.png",
+    "bytes": 87636,
+    "sha256": "bf446d8f70ef7d0164f27e8e73a3803f3bdd942b93b0ed12e913c9b38c0ac14a"
+  },
+  {
+    "path": "source/data/trial04/results/updates.csv",
+    "bytes": 46885,
+    "sha256": "de47f7d170ca3e0c4f7a32af6bb1c209da25e510628389bb641eafeccd95f7b6"
+  },
+  {
+    "path": "source/data/trial04/start.json",
+    "bytes": 581,
+    "sha256": "92fb3792f7cdf5927e07de0248d882677baba2751aee5866f49f2285e0de5dce"
+  },
+  {
+    "path": "source/data/trial04/start_bearings.csv",
+    "bytes": 8636,
+    "sha256": "af8e86c7050ec08e83d7b150f23530bed4dccd57dfbae47c953cb06267e6616f"
+  },
+  {
+    "path": "source/data/trial04/start_range.csv",
+    "bytes": 1961,
+    "sha256": "3f7ae07ad96ad8a3228dee5d5ecab3ad662285f5763811225c4e1dc46354a0b6"
+  },
+  {
+    "path": "source/data/trial05/halfway.json",
+    "bytes": 208,
+    "sha256": "d09747b3f94660cc15da56502f734c6ada7c5584bb7b5066ac4d75359faad542"
+  },
+  {
+    "path": "source/data/trial05/halfway_bearings.csv",
+    "bytes": 8759,
+    "sha256": "d117e3ddcf3cb8477ec2e84b69ccf4d66d201cd82f0b37674c73d586d056e95e"
+  },
+  {
+    "path": "source/data/trial05/halfway_range.csv",
+    "bytes": 1185,
+    "sha256": "0784f92c222cc8e506417528ec94ca1ccd58f3606c2b9dfead0df4c4afd401ca"
+  },
+  {
+    "path": "source/data/trial05/motion.csv",
+    "bytes": 59247,
+    "sha256": "e431a6a53e85585f87df382f64d8f0255a5c812fbebc26bbed177524ee7b4edf"
+  },
+  {
+    "path": "source/data/trial05/motion.json",
+    "bytes": 323,
+    "sha256": "8cab808e52e078803e4a378236c5797ddfdfdd53770f717884a7e1f5f09924c9"
+  },
+  {
+    "path": "source/data/trial05/results/estimate.json",
+    "bytes": 1858,
+    "sha256": "b56144fe076c44757bae604dc6fa55191279a39924851804e4ead757e2a06875"
+  },
+  {
+    "path": "source/data/trial05/results/tag_map.png",
+    "bytes": 88248,
+    "sha256": "da7a2fff01dd667f2fb1cbe887eec6d8d45283529b6ececeb4d2efcd6bc7c42e"
+  },
+  {
+    "path": "source/data/trial05/results/updates.csv",
+    "bytes": 46816,
+    "sha256": "d1d7ff9f7110d49fc49f40cc33620c4eec68e00e1d1c37d28a1810cbb5c12684"
+  },
+  {
+    "path": "source/data/trial05/start.json",
+    "bytes": 582,
+    "sha256": "3285d1dcb96dd6b8a288f4f08ab2c238346b3d1230ce5100f22c0a2bf3884e4b"
+  },
+  {
+    "path": "source/data/trial05/start_bearings.csv",
+    "bytes": 8832,
+    "sha256": "b1725e195c05b267cd35ad667eb02839e7f5ba2cbbb2b22675db5b0a368e23c4"
+  },
+  {
+    "path": "source/data/trial05/start_range.csv",
+    "bytes": 1958,
+    "sha256": "f01243fb9f0edb296318cc6ec942d3f378512a5964876308620ec88f89b58dd8"
+  },
+  {
+    "path": "source/report/Phase5_Waleed_Afzaal_Report .pdf",
+    "bytes": 1725025,
+    "sha256": "5ba5e9d97463fc0edf0547a402723db947ec5ed247e3bed2974e8e665bece22f"
+  },
+  {
+    "path": "source/videos/WhatsApp Video 2026-12-04 at 1.41.11 AM.mp4",
+    "bytes": 7170927,
+    "sha256": "8af757918091f82952f76e9d27835a88dc9298648203991780246b48c23201ad"
+  }
+]
