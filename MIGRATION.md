@@ -13,4 +13,4 @@ The root GitHub Actions workflow validates both Phase 5 versions from their new 
 
 Validation: 32 Phase 4 unit tests passed; 9 estimator tests passed in each Phase 5 version. Exact Git tree comparisons passed for all four imports.
 
-The original repositories retain their existing history and URLs as archived references; their descriptions link to this repository. Issues, pull requests, releases, and repository settings are not migrated.
+The original repositories retain their existing history and URLs; their descriptions and homepage links direct readers to this repository. Archiving remains pending because automatic approval review blocked that action. Issues, pull requests, releases, and repository settings are not migrated.

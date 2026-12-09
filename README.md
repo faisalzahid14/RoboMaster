@@ -27,4 +27,4 @@ Phases 1 and 2 were not present among the source GitHub repositories at consolid
 
 The projects were imported without squashing their Git histories. Each source default-branch commit remains an ancestor of this repository's main branch. See [MIGRATION.md](MIGRATION.md) for source URLs, imported commits, and verification details.
 
-The original repositories remain available as archived references. Development continues here.
+The original repositories remain available as references, with links directing readers here. Development continues here.
