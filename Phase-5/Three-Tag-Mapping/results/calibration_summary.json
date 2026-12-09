@@ -1,0 +1,79 @@
+{
+  "bearing_frames": 200,
+  "relative_sd_rad": [
+    0.0002559662925103404,
+    0.00025665215724089853
+  ],
+  "pixel_floor_rad": 0.0022498531764910453,
+  "adopted_relative_sd_rad": 0.00225,
+  "range": [
+    {
+      "position": "start",
+      "samples": 50,
+      "mean_m": 2.1013599920272825,
+      "sd_m": 0.003262421782323026,
+      "body_front_to_wall_m": 2.035,
+      "sensor_face_to_wall_interval_m": [
+        2.055,
+        2.065
+      ],
+      "bias_interval_m": [
+        0.03635999202728238,
+        0.04635999202728237
+      ]
+    },
+    {
+      "position": "second",
+      "samples": 50,
+      "mean_m": 1.4897399973869323,
+      "sd_m": 0.0018605495894508247,
+      "body_front_to_wall_m": 1.435,
+      "sensor_face_to_wall_interval_m": [
+        1.455,
+        1.465
+      ],
+      "bias_interval_m": [
+        0.02473999738693225,
+        0.034739997386932245
+      ]
+    },
+    {
+      "position": "third",
+      "samples": 50,
+      "mean_m": 0.5353200173377991,
+      "sd_m": 0.0006527819867657722,
+      "body_front_to_wall_m": 0.5,
+      "sensor_face_to_wall_interval_m": [
+        0.52,
+        0.53
+      ],
+      "bias_interval_m": [
+        0.0053200173377991045,
+        0.015320017337799103
+      ]
+    }
+  ],
+  "travel": [
+    {
+      "run": 1,
+      "odom_m": 1.1022784617045067,
+      "reported_tape_m": 1.0950000000000002,
+      "tape_minus_odom_m": -0.0072784617045065225
+    },
+    {
+      "run": 2,
+      "odom_m": 1.1001103289795908,
+      "reported_tape_m": 1.1150000000000002,
+      "tape_minus_odom_m": 0.01488967102040939
+    },
+    {
+      "run": 3,
+      "odom_m": 1.1009394672431594,
+      "reported_tape_m": 1.1150000000000002,
+      "tape_minus_odom_m": 0.014060532756840827
+    }
+  ],
+  "travel_rms_recomputed_m": 0.012548265342085882,
+  "adopted_travel_sigma_m": 0.0125,
+  "external_measurements_source": "Supplied source report, sections 1 and 6; not separately stored as raw tape CSV"
+}
