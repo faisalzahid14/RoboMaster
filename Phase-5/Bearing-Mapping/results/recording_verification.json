@@ -1,0 +1,116 @@
+{
+  "verified_on": "2026-12-09",
+  "trials": [
+    {
+      "trial": "trial01",
+      "stops": [
+        {
+          "stop": "start",
+          "frames": 50,
+          "first_stamp_s": 1796318052.8597853,
+          "last_stamp_s": 1796318056.7203994,
+          "sha256": "a4671e518ed302659fb922789e19c31e675f44c79cc700ff12e1385ddfe7068c"
+        },
+        {
+          "stop": "halfway",
+          "frames": 50,
+          "first_stamp_s": 1796318323.4855864,
+          "last_stamp_s": 1796318326.184405,
+          "sha256": "647deff1b57f4b59fb845c6d1e6a31e8c6800675cf3e95a27b516282dc0e9801"
+        }
+      ],
+      "scalar_updates": 200,
+      "results_reproduced": true
+    },
+    {
+      "trial": "trial02",
+      "stops": [
+        {
+          "stop": "start",
+          "frames": 50,
+          "first_stamp_s": 1796318587.1587367,
+          "last_stamp_s": 1796318594.0850384,
+          "sha256": "0e842e706e5d8394a955f68b65711081d55b6f3f2bea03410dc93879da61f1ba"
+        },
+        {
+          "stop": "halfway",
+          "frames": 50,
+          "first_stamp_s": 1796318706.6860666,
+          "last_stamp_s": 1796318709.109961,
+          "sha256": "5f9f3ba39ba5a54f2198cfabf5920403faa846b9986471ae492afc145faffdf9"
+        }
+      ],
+      "scalar_updates": 200,
+      "results_reproduced": true
+    },
+    {
+      "trial": "trial03",
+      "stops": [
+        {
+          "stop": "start",
+          "frames": 50,
+          "first_stamp_s": 1796319180.5748835,
+          "last_stamp_s": 1796319183.037455,
+          "sha256": "ad32068352b153b97e4a709a68e8b8fce72b32ef6cf1523e5c48572ff8d82848"
+        },
+        {
+          "stop": "halfway",
+          "frames": 50,
+          "first_stamp_s": 1796319300.2262356,
+          "last_stamp_s": 1796319302.462323,
+          "sha256": "064c8c3be79872b015cbdd7905c39f453e624c2c26a61f10fbd6c68e3b6129c4"
+        }
+      ],
+      "scalar_updates": 200,
+      "results_reproduced": true
+    },
+    {
+      "trial": "trial04",
+      "stops": [
+        {
+          "stop": "start",
+          "frames": 50,
+          "first_stamp_s": 1796319540.6019616,
+          "last_stamp_s": 1796319543.7697675,
+          "sha256": "af8e86c7050ec08e83d7b150f23530bed4dccd57dfbae47c953cb06267e6616f"
+        },
+        {
+          "stop": "halfway",
+          "frames": 50,
+          "first_stamp_s": 1796319657.7612836,
+          "last_stamp_s": 1796319660.224116,
+          "sha256": "6419eaf1c9e20bcd57913af054fb5ce160939cfc4d2e0cbb2794981f0b58b156"
+        }
+      ],
+      "scalar_updates": 200,
+      "results_reproduced": true
+    },
+    {
+      "trial": "trial05",
+      "stops": [
+        {
+          "stop": "start",
+          "frames": 50,
+          "first_stamp_s": 1796319765.3659625,
+          "last_stamp_s": 1796319768.6636753,
+          "sha256": "b1725e195c05b267cd35ad667eb02839e7f5ba2cbbb2b22675db5b0a368e23c4"
+        },
+        {
+          "stop": "halfway",
+          "frames": 50,
+          "first_stamp_s": 1796319838.2618427,
+          "last_stamp_s": 1796319840.823635,
+          "sha256": "d117e3ddcf3cb8477ec2e84b69ccf4d66d201cd82f0b37674c73d586d056e95e"
+        }
+      ],
+      "scalar_updates": 200,
+      "results_reproduced": true
+    }
+  ],
+  "scalar_updates": 1000,
+  "original_local_input_files_matched": 47,
+  "video_hash_matches": true,
+  "pipeline_check": "Every correction uses a logged relative bearing; no generated, resampled or duplicated observations were added. Worked-example test values are separate from trial estimation.",
+  "user_confirmation": "User confirms real-time physical acquisition and completion of experiment/video requirements, including the video already present on GitHub.",
+  "verification_scope": "Checks establish input consistency and result reproduction; physical acquisition and course acceptance are user-confirmed. Exported trial bursts contain 50 frames per stop; the independent bearing calibration contains 200."
+}

@@ -1,0 +1,24 @@
+FIVE-MINUTE SPEAKING NOTES (300 seconds total)
+
+1 — ARENA (40 s)
+The recorded experiment places three 7.3 cm AprilTags on a wall. Tag 1 is central, with reported tape separations of 377 mm to Tag 2 and 273 mm to Tag 3. The initial camera defines the origin, forward is x and left is y. Initial depth is about 2.234 m; the robot travels about 1.118 m and takes a second burst. The diagram is idealized. Wall alignment, lateral drift and sensor offset affect accuracy. Describe the recorded setup; the separately supplied demonstration footage is not synchronized with these logs.
+
+2 — FILTER (50 s)
+The state contains depth D, travel s, and lateral coordinates y2 and y3. Lowercase p denotes a landmark position, not an extra state: p1=(D,0), p2=(D,y2), p3=(D,y3). Uppercase P is covariance, lowercase s is travel, and uppercase S is innovation variance. Since the map and total travel are static unknown parameters, prediction copies the estimate and covariance: F=I, Q=0. This differs from a moving-robot localization filter. We predict a bearing, subtract it from the measured bearing, compute sensitivity H and gain K, then correct state and covariance. Each frame gives two scalar corrections. Range and odometry enter once as priors.
+
+3 — STATE CHANGES (55 s)
+The x-axis is scalar update count, not time. Fifty start frames give updates 1–100; halfway begins at 101. The side guesses are initialized from the first halfway frame with loose 0.30 m SD, and this initialization must be disclosed. During start observations, H_s=0 and initial s cross covariances are zero, so s remains unchanged. At halfway, sensitivity to s appears. The shared geometry constrains depth and side coordinates. Trial 05 depth goes from 2.23432 to 2.20377 m; travel changes from 1.11784 to 1.11813 m; final y2=0.37602 m and y3=-0.27412 m. Corrections revise our geometry estimates; they do not mean landmarks moved.
+
+4 — COVARIANCE (55 s)
+P is a 4-by-4 matrix. Diagonal elements are state variances in m²; off-diagonal elements record correlated uncertainty. The left graph shows variances and the right shows their square roots in mm. Both use log scales. Prediction neither grows nor shrinks covariance because Q=0. An accepted scalar measurement subtracts ggᵀ/S, a positive-semidefinite matrix, so each diagonal cannot increase; individual off-diagonal entries need not decrease. Depth SD drops from 104.8 to 24.2 mm; travel SD from 12.5 to 12.2 mm; lateral SDs from 300 to 4.27 and 3.11 mm. The tightly constrained travel prior changes less. These are model uncertainties, not proof of physical accuracy.
+
+5 — INNOVATIONS (60 s)
+z is the measured relative bearing and h is the prediction BEFORE that measurement's correction. Innovation e is their wrapped difference. R=(0.00225 rad)² is constant measurement variance; S=HPHᵀ+R combines projected state uncertainty and measurement noise. S is not guaranteed to decrease at every step because H and observation geometry change. At halfway, the effective depth becomes D-s and the new view supplies different information. Inspect both tags separately. The normalized innovation e²/S is compared to 3.84. All 200 updates are accepted. Small normalized innovations do not prove perfect accuracy: the adopted noise exceeds stationary scatter and adjacent frames may be correlated.
+
+6 — GAIN AND CLOSE (40 s)
+K has one entry per state in m/rad, multiplying e in rad. It depends on both covariance and sensitivity; it need not decrease monotonically or stay positive. At halfway its behavior changes with geometry. Cross covariance allows a measurement of one tag to update other components. Final positions are p1=(2.20377,0), p2=(2.20377,0.37602), p3=(2.20377,-0.27412) m. This presentation uses only the four-state analysis, not the separate scalar appendix. The exported recordings contain 50 frames per stop. The experimenter confirms that all experiment and video requirements have been completed and accepted. No synthetic frames were added.
+
+REPRODUCE
+python3 code/build_report.py
+python3 code/presentation.py
+All plots replay recorded CSV/JSON files. No observations are simulated or duplicated. CSV diagnostics include priors, posterior full P, all state values, a, q, H, g, K, z, h, corrected h, e, R, S, gate score and decisions, for every trial.

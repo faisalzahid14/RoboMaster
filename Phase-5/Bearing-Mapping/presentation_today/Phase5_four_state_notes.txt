@@ -1,0 +1,17 @@
+four_state: six slides / five minutes. Recorded Trial 05. Times: 55, 50, 55, 40, 60, 40 seconds.
+
+1. Explain P versus sqrt(P). Snapshot diagonal values are SD in mm; off-diagonal values are correlations, not covariance entries. Prediction has Q=0. Only accepted corrections reduce uncertainty.
+
+2. Describe the state curves and dashed stop boundary. D and s are fixed parameters in the scalar model; they are estimated variables in the four-state model. Initial bands are omitted only at update zero for readability.
+
+3. e is before correction. S is innovation variance. The gate band is sqrt(3.84*S). Look for persistent cross-stop disagreement. Accepted mean d² is not a physical-accuracy certificate.
+
+4. Gain plotted is absolute applied K times measurement SD in mm. A rejected reading still has a computed candidate K; it has no applied correction.
+
+5. State prediction is static. Explain predicted bearing, innovation, sensitivity, gain, correction and rejection. The first halfway example is computed from the recorded sequence.
+
+6. Describe actual arena and counts. Existing data have 50 frames per stop; do not claim 200. Tape offsets are supplied references, not newly measured values. Measurements come from the preserved uploaded archive; no new acquisition or synthetic observations are represented.
+
+Slide 7 contains measurements and estimated distances; slide 8 explains R calibration; slide 9 is the symbol/formula reference. The first six slides remain the five-minute talk.
+
+This deck follows the written assignment/14A. It does not implement 14B’s fixed-D,s scalar estimator. Range and odometry enter once as uncertain priors. The first halfway bearing pair initializes side guesses per the assignment. Final state and covariance match the saved recorded result.

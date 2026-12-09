@@ -1,0 +1,16 @@
+[
+  {
+    "path": "figures/faisal_video_frame_1.jpg",
+    "frame_index": 38,
+    "timestamp_seconds": 1.5959602094240837,
+    "source_video": "media/WhatsApp Video 2026-12-07 at 19.31.27.mp4",
+    "sha256": "f5925b3ff0bc6a09ec4472be6f5d6ee7ac06e07c661e85e891b59dfdf4d05592"
+  },
+  {
+    "path": "figures/faisal_video_frame_2.jpg",
+    "frame_index": 114,
+    "timestamp_seconds": 4.7878806282722515,
+    "source_video": "media/WhatsApp Video 2026-12-07 at 19.31.27.mp4",
+    "sha256": "4b9a6b6ad8736f3d8659f977ee7aae3a50fd2172e3b11e4de786ca08d2fb4232"
+  }
+]
