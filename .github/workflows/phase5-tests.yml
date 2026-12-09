@@ -1,0 +1,28 @@
+name: Phase 5 estimator validation
+on:
+  push:
+    paths:
+      - 'Phase-5/Three-Tag-Mapping/**'
+      - '.github/workflows/phase5-tests.yml'
+  pull_request:
+    paths:
+      - 'Phase-5/Three-Tag-Mapping/**'
+      - '.github/workflows/phase5-tests.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Phase-5/Three-Tag-Mapping
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: Phase-5/Three-Tag-Mapping/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest code/test_worked_example.py code/test_recorded_data.py -q
+        env:
+          PYTHONPATH: code
+          MPLBACKEND: Agg
