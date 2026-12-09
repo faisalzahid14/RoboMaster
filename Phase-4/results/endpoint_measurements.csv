@@ -1,0 +1,11 @@
+run,folder,front_gap_cm,x_m,y_m,heading_rad,note
+run02,run02_20261130T114118_574056Z,15.5,1.355,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run03,run03_20261130T115334_566218Z,20,1.31,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run04,run04_20261130T115731_519099Z,19,1.32,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run05,run05_20261130T120009_839707Z,18,1.33,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run06,run06_20261130T120259_379527Z,18,1.33,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run07,run07_20261130T120438_044686Z,18,1.33,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run08,run08_20261130T120607_676778Z,18.5,1.325,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run09,run09_20261130T120838_577624Z,20,1.31,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run10,run10_20261130T121513_469856Z,19,1.32,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
+run11,,19,1.32,-0.66,,Transcribed from existing physical_run_metrics.csv and physical report; x derived from tape gap; y from reported tape centreline alignment; resolution and yaw not supplied.
