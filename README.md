@@ -6,8 +6,8 @@ RoboMaster EP Core coursework and experiments for SCE 672 at KFUPM, organized by
 | --- | --- | --- |
 | [Phase 3](Phase-3/README.md) | Odometry error | Experiment scripts, eight-trial measurements, report, and demonstration |
 | [Phase 4](Phase-4/README.md) | AprilTag bearing EKF | ROS 2 control, physical experiments, results, and reports |
-| [Phase 5 — bearing mapping](Phase-5/Bearing-Mapping/README.md) | Bearing-based mapping | Original Phase 5 implementation and supporting material |
-| [Phase 5 — three-tag mapping](Phase-5/Three-Tag-Mapping/README.md) | Recorded three-tag mapping | Five recorded trials, validated EKF, report, and video |
+| [Phase 5 — bearing mapping](Phase-5/Bearing-Mapping/README.md) | Bearing-based mapping | Latest `PHASE-5` version, reports, and supporting material |
+| [Phase 5 — three-tag mapping](Phase-5/Three-Tag-Mapping/README.md) | Recorded three-tag mapping | Earlier three-tag version, recorded trials, validated EKF, report, and video |
 
 Open each project's README for its setup, dependencies, run commands, and reports. Run commands from that project's folder so its existing relative paths continue to work. The two Phase 5 projects are retained separately as distinct versions.
 
